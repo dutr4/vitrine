@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T19:30:06-03:00",
+  "gerado_em": "2026-12-08T07:30:06-03:00",
   "total": 91,
   "ofertas": [
     {
@@ -60,7 +60,7 @@
       "imagem": "https://m.media-amazon.com/images/I/51OmxaZFbNL._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 749.9,
       "desconto_pct": 24,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "categoria": "Cozinha",
       "titulo": "Panificadora Automática Master Bread, Mondial, Preto, 700W, 220V - NPF-53 | Amazon.com.br",
       "origem": "curadoria"
@@ -73,15 +73,15 @@
       "guia": "/guias/frigobar/",
       "guia_rotulo": "Guia: como escolher o tamanho certo",
       "descartar": null,
-      "preco": 813.3,
+      "preco": 771.8,
       "disponivel": true,
       "titulo_produto": "Frigobar Eos 71 Litros Ice Compact Branco Efb80 110v | Amazon.com.br",
       "estrelas": 4.6,
       "avaliacoes": 13,
       "imagem": "https://m.media-amazon.com/images/I/41W+miLnA1L._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 865.56,
-      "desconto_pct": 6,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "desconto_pct": 11,
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "categoria": "Casa & Utilidades",
       "titulo": "Frigobar Eos 71 Litros Ice Compact Branco Efb80 110v | Amazon.com.br",
       "origem": "curadoria"
@@ -182,14 +182,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0FJNSJCFW",
       "titulo": "Frigobar 67 Litros Inverter Bivolt Midea Bivolt | Amazon.com.br",
-      "preco": 849.01,
+      "preco": 849.0,
       "preco_referencia": 1149.0,
       "estrelas": 4.7,
       "avaliacoes": 120,
@@ -202,21 +202,21 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.83,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0DPKZLMPC",
       "titulo": "MONDIAL Aspirador de Pó Turbo Cycle Hepa, Azul Escuro/Inox, 1550W, 110V - AP-41-BLI",
-      "preco": 179.6,
+      "preco": 188.09,
       "preco_referencia": 329.9,
       "estrelas": 4.8,
       "avaliacoes": 363,
       "imagem": "https://m.media-amazon.com/images/I/41Vq3lzz1HL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 46,
+      "desconto_pct": 43,
       "categoria": "Casa & Utilidades",
       "titulo_produto": "MONDIAL Aspirador de Pó Turbo Cycle Hepa, Azul Escuro/Inox, 1550W, 110V - AP-41-BLI",
       "disponivel": true,
@@ -224,7 +224,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -246,7 +246,7 @@
       "titulo_jaccard": 0.9,
       "estrelas_produto": 4.0,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -268,7 +268,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 309,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -290,7 +290,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 803,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -334,7 +334,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 545,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -363,14 +363,14 @@
     {
       "asin": "B0D9C2GQ9D",
       "titulo": "MONDIAL Ventilador de Coluna 40cm Turbo, Preto/Prata, 140W, 220V - NVT-40C-8P-B",
-      "preco": 227.05,
+      "preco": 221.67,
       "preco_referencia": 319.9,
       "estrelas": 4.5,
       "avaliacoes": 784,
       "imagem": "https://m.media-amazon.com/images/I/51s-NnLhTVL._AC_SX569_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 29,
+      "desconto_pct": 31,
       "categoria": "Casa & Utilidades",
       "titulo_produto": "MONDIAL Ventilador de Coluna 40cm Turbo, Preto/Prata, 140W, 220V - NVT-40C-8P-B",
       "disponivel": true,
@@ -378,7 +378,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 757,
-      "verificado_em": "2026-12-06T19:30:07-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -400,7 +400,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 102,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -466,7 +466,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 540,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -488,7 +488,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 716,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -512,7 +512,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 830,
-      "verificado_em": "2026-12-07T19:30:06-03:00"
+      "verificado_em": "2026-12-08T07:30:06-03:00"
     },
     {
       "asin": "B09N5G6DGX",
@@ -530,14 +530,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B08JZCNYZV",
       "titulo": "Philco Liquidificador PLQ1350 Turbo Glass 127V | Amazon.com.br",
-      "preco": 152.9,
+      "preco": 152.91,
       "preco_referencia": 339.0,
       "estrelas": 4.3,
       "avaliacoes": 543,
@@ -550,7 +550,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.86,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -590,7 +590,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -610,7 +610,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -651,7 +651,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.94,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -693,7 +693,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.94,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -713,7 +713,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -735,7 +735,7 @@
       "titulo_jaccard": 0.86,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -757,7 +757,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 966,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -779,21 +779,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 704,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B09NHW7XN3",
       "titulo": "MONDIAL Micro-Ondas, Espelhado, 1400W, 220V - MO-02-34-E",
-      "preco": 493.81,
+      "preco": 489.0,
       "preco_referencia": 809.83,
       "estrelas": 4.4,
       "avaliacoes": 512,
       "imagem": "https://m.media-amazon.com/images/I/61hwnGbImPL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 39,
+      "desconto_pct": 40,
       "categoria": "Cozinha",
       "titulo_produto": "MONDIAL Micro-Ondas, Espelhado, 1400W, 220V - MO-02-34-E",
       "disponivel": true,
@@ -801,7 +801,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 492,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -826,7 +826,7 @@
       "descartar": null,
       "origem": "coleta",
       "tentativas_falhas": 1,
-      "verificado_em": "2026-12-07T19:30:06-03:00"
+      "verificado_em": "2026-12-08T07:30:06-03:00"
     },
     {
       "asin": "B09LMFKL6G",
@@ -846,7 +846,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 695,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -887,14 +887,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0CYCJ66Y8",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto 3/8\" WF-700K10, com 11 Acessórios e Maleta, Controle de Velocidade, 700W 220V | Amazon.com.br",
-      "preco": 143.09,
+      "preco": 143.1,
       "preco_referencia": 239.9,
       "estrelas": 4.6,
       "avaliacoes": 919,
@@ -908,7 +908,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -929,7 +929,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -949,7 +949,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -969,7 +969,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -989,7 +989,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.89,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1009,7 +1009,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1031,7 +1031,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 776,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1053,7 +1053,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 45,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1075,7 +1075,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 44,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1099,7 +1099,7 @@
       "avaliacoes_produto": 867,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-07T19:30:06-03:00"
+      "verificado_em": "2026-12-08T07:30:06-03:00"
     },
     {
       "asin": "B0DLXVM1SZ",
@@ -1119,7 +1119,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 280,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1141,7 +1141,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 325,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1187,7 +1187,7 @@
       "avaliacoes_produto": 716,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-06T19:30:07-03:00"
+      "verificado_em": "2026-12-08T07:30:06-03:00"
     },
     {
       "asin": "B098GTQL6N",
@@ -1209,14 +1209,14 @@
       "avaliacoes_produto": 322,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-07T19:30:06-03:00"
+      "verificado_em": "2026-12-08T07:30:06-03:00"
     },
     {
       "asin": "B0DDM2P8VM",
       "titulo": "Monitor BRX 21\" LED 75hz HDMI VGA Preto | Amazon.com.br",
       "preco": 233.7,
       "preco_referencia": 452.0,
-      "estrelas": 4.2,
+      "estrelas": 4.3,
       "avaliacoes": 201,
       "imagem": "https://m.media-amazon.com/images/I/71pno3IJdoL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
@@ -1228,7 +1228,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.8,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1248,7 +1248,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.95,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1268,7 +1268,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1290,7 +1290,7 @@
       "titulo_jaccard": 0.93,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1312,14 +1312,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 759,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D1DN9GR2",
       "titulo": "Teclado Mecânico Gamer Sem Fio Logitech G515 com Design TKL,Tecnologia LIGHTSPEED, RGB LIGHTSYNC, Conexão USB ou Bluetooth, Switch GL Brown Tactile e Bateria Recarregável - Branco",
-      "preco": 629.11,
+      "preco": 629.09,
       "preco_referencia": 949.9,
       "estrelas": 4.8,
       "avaliacoes": 651,
@@ -1334,7 +1334,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 651,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1363,14 +1363,14 @@
     {
       "asin": "B0CJVJPRXJ",
       "titulo": "Monitor 19.5\" LED, Widescreen, 75Hz, 2ms, HD, HDMI, VGA, VESA, Ajuste de inclinação - 3green M195WHD",
-      "preco": 188.1,
+      "preco": 208.9,
       "preco_referencia": 309.35,
       "estrelas": 4.1,
       "avaliacoes": 330,
       "imagem": "https://m.media-amazon.com/images/I/51siVmIvWnL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 39,
+      "desconto_pct": 32,
       "categoria": "Informática",
       "titulo_produto": "Monitor 19.5\" LED, Widescreen, 75Hz, 2ms, HD, HDMI, VGA, VESA, Ajuste de inclinação - 3green M195WHD",
       "disponivel": true,
@@ -1380,7 +1380,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.1,
       "avaliacoes_produto": 330,
-      "verificado_em": "2026-12-07T19:30:06-03:00"
+      "verificado_em": "2026-12-08T07:30:06-03:00"
     },
     {
       "asin": "B0FTZN4CM3",
@@ -1400,7 +1400,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 230,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1422,7 +1422,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 274,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1444,7 +1444,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 492,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1466,7 +1466,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 591,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1488,21 +1488,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 213,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0FPDW9PLB",
       "titulo": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
-      "preco": 1159.38,
+      "preco": 1215.05,
       "preco_referencia": 1799.0,
-      "estrelas": 4.8,
+      "estrelas": 4.7,
       "avaliacoes": 208,
       "imagem": "https://m.media-amazon.com/images/I/91P194qjQmL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 36,
+      "desconto_pct": 32,
       "categoria": "Informática",
       "titulo_produto": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
       "disponivel": true,
@@ -1510,7 +1510,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 198,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1532,7 +1532,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 735,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1554,7 +1554,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 490,
-      "verificado_em": "2026-12-03T07:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1574,28 +1574,28 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D9YS13X6",
       "titulo": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Inox 11kg 127V | Amazon.com.br",
-      "preco": 3099.0,
+      "preco": 2935.89,
       "preco_referencia": 3893.68,
-      "estrelas": 4.7,
+      "estrelas": 4.8,
       "avaliacoes": 129,
       "imagem": "https://m.media-amazon.com/images/I/51Yb5tekSxL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 20,
+      "desconto_pct": 25,
       "categoria": "Lavanderia",
       "tentativas_falhas": 1,
       "titulo_produto": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Inox 11kg 127V | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1615,7 +1615,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1635,7 +1635,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1686,14 +1686,14 @@
     {
       "asin": "B0D15331MK",
       "titulo": "SUGGAR LAVADORA DE ROUPAS LAVAMAX ECO 15KG 110V BRANCA LE1521BR",
-      "preco": 502.55,
+      "preco": 476.1,
       "preco_referencia": 589.0,
       "estrelas": 4.4,
       "avaliacoes": 350,
       "imagem": "https://m.media-amazon.com/images/I/51NVHwCuEqL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 15,
+      "desconto_pct": 19,
       "categoria": "Lavanderia",
       "titulo_produto": "SUGGAR LAVADORA DE ROUPAS LAVAMAX ECO 15KG 110V BRANCA LE1521BR",
       "disponivel": true,
@@ -1701,7 +1701,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 339,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1723,7 +1723,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 115,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1745,7 +1745,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 705,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1767,7 +1767,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 396,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1789,7 +1789,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 40,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1811,7 +1811,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 47,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1833,7 +1833,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.2,
       "avaliacoes_produto": 30,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1877,7 +1877,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.0,
       "avaliacoes_produto": 79,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1899,7 +1899,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 712,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1921,7 +1921,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 160,
-      "verificado_em": "2026-12-07T19:30:06-03:00",
+      "verificado_em": "2026-12-08T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
