@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T19:30:06-03:00",
+  "gerado_em": "2026-12-12T07:30:06-03:00",
   "total": 90,
   "ofertas": [
     {
@@ -60,7 +60,7 @@
       "imagem": "https://m.media-amazon.com/images/I/51OmxaZFbNL._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 749.9,
       "desconto_pct": 29,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "categoria": "Cozinha",
       "titulo": "Panificadora Automática Master Bread, Mondial, Preto, 700W, 220V - NPF-53 | Amazon.com.br",
       "origem": "curadoria"
@@ -81,7 +81,7 @@
       "imagem": "https://m.media-amazon.com/images/I/41W+miLnA1L._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 865.56,
       "desconto_pct": 14,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "categoria": "Casa & Utilidades",
       "titulo": "Frigobar Eos 71 Litros Ice Compact Branco Efb80 110v | Amazon.com.br",
       "origem": "curadoria"
@@ -161,7 +161,7 @@
       "imagem": "https://m.media-amazon.com/images/I/6157NUZTSsL._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 322.07,
       "desconto_pct": 6,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "categoria": "Informática",
       "titulo": "Gamdias Water Cooler Aura GL240 V2 240mm ARGB Compatível c/ Intel LGA 1700/1200/1151 e AMD AM5/AM4 Desktop | Amazon.com.br",
       "origem": "curadoria"
@@ -182,14 +182,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0FJNSJCFW",
       "titulo": "Frigobar 67 Litros Inverter Bivolt Midea Bivolt | Amazon.com.br",
-      "preco": 849.01,
+      "preco": 849.0,
       "preco_referencia": 1149.0,
       "estrelas": 4.7,
       "avaliacoes": 120,
@@ -202,7 +202,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.83,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -224,7 +224,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -246,7 +246,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 309,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -297,7 +297,7 @@
     {
       "asin": "B0DZR84Z5X",
       "titulo": "Aspirador de Pó Vertical com fio portátil de mão 2 em 1 potente 1600W cabo 4.7m com capacidade 950 ml filtro HEPA STK17 Azul STK 127v",
-      "preco": 224.9,
+      "preco": 224.92,
       "preco_referencia": 329.9,
       "estrelas": 4.6,
       "avaliacoes": 550,
@@ -312,7 +312,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 545,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -336,7 +336,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 344,
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B0D9C2GQ9D",
@@ -356,14 +356,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 757,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0DTM1KHZT",
       "titulo": "Aspirador de pó com saco 1800W Electrolux Experience com Filtro Hepa (EQP40) 220V",
-      "preco": 449.91,
+      "preco": 449.9,
       "preco_referencia": 849.0,
       "estrelas": 4.7,
       "avaliacoes": 108,
@@ -378,7 +378,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 102,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -422,7 +422,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 164,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -444,7 +444,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 540,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -466,7 +466,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 716,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -490,7 +490,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 830,
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B09N5G6DGX",
@@ -508,7 +508,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -568,7 +568,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -588,7 +588,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -615,7 +615,7 @@
     {
       "asin": "B0F4G5L639",
       "titulo": "Liquidificador Arno Power Mix 700W LQ19, Preto, Jarra de 2,4L, 4 Lâminas AFIAMAX 18% Mais Afiadas, 3 Velocidades, Alta Durabilidade e Desempenho Superior, 220V | Amazon.com.br",
-      "preco": 108.0,
+      "preco": 107.99,
       "preco_referencia": 199.99,
       "estrelas": 4.5,
       "avaliacoes": 399,
@@ -629,7 +629,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.94,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -657,21 +657,21 @@
     {
       "asin": "B0B5YSQ8TJ",
       "titulo": "Batedeira planetária Electrolux potente capacidade 5L 750W 12 velocidades tigela inox função pulsar massa pesada pes antiderrapante EKM40 preto 127v | Amazon.com.br",
-      "preco": 417.95,
+      "preco": 427.4,
       "preco_referencia": 779.9,
       "estrelas": 4.5,
       "avaliacoes": 672,
       "imagem": "https://m.media-amazon.com/images/I/51+Eg-ziV1L._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 46,
+      "desconto_pct": 45,
       "categoria": "Cozinha",
       "tentativas_falhas": 1,
       "titulo_produto": "Batedeira planetária Electrolux potente capacidade 5L 750W 12 velocidades tigela inox função pulsar massa pesada pes antiderrapante EKM40 preto 127v | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.94,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -691,7 +691,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -713,7 +713,7 @@
       "titulo_jaccard": 0.86,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -735,14 +735,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 966,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B09SVQS9SJ",
       "titulo": "Liquidificador Electrolux inox jarra de vidro resistente capacidade 1,5L 5 velocidades função pulsar 700W EBS30 220v",
-      "preco": 224.9,
+      "preco": 224.91,
       "preco_referencia": 449.0,
       "estrelas": 4.7,
       "avaliacoes": 708,
@@ -757,7 +757,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 704,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -779,7 +779,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 492,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -804,7 +804,7 @@
       "descartar": null,
       "origem": "coleta",
       "tentativas_falhas": 1,
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B09LMFKL6G",
@@ -824,7 +824,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 695,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -865,14 +865,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0CYCJ66Y8",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto 3/8\" WF-700K10, com 11 Acessórios e Maleta, Controle de Velocidade, 700W 220V | Amazon.com.br",
-      "preco": 143.11,
+      "preco": 143.1,
       "preco_referencia": 239.9,
       "estrelas": 4.6,
       "avaliacoes": 919,
@@ -886,7 +886,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -907,14 +907,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B07C5XYT22",
       "titulo": "Philco Furadeira Pfu01M, 220V 051102002, Azul/Preto/Cinza Velocidade Variável | Amazon.com.br",
-      "preco": 123.1,
+      "preco": 123.11,
       "preco_referencia": 163.6,
       "estrelas": 4.7,
       "avaliacoes": 312,
@@ -927,7 +927,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -947,7 +947,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -967,27 +967,27 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.89,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B07C5Q1FGG",
       "titulo": "Philco Furadeira Pfu01Mf 127V, 051101003, Azul/Preto/Cinza Controle eletrônico de velocid | Amazon.com.br",
-      "preco": 139.9,
+      "preco": 125.9,
       "preco_referencia": 204.5,
       "estrelas": 4.5,
       "avaliacoes": 195,
       "imagem": "https://m.media-amazon.com/images/I/51QzjnUQwJL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 32,
+      "desconto_pct": 38,
       "categoria": "Ferramentas & Automotivo",
       "titulo_produto": "Philco Furadeira Pfu01Mf 127V, 051101003, Azul/Preto/Cinza Controle eletrônico de velocid | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1009,7 +1009,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 776,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1031,7 +1031,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 45,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1053,7 +1053,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 44,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1062,7 +1062,7 @@
       "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
       "preco": 158.9,
       "preco_referencia": 325.06,
-      "estrelas": 4.7,
+      "estrelas": 4.8,
       "avaliacoes": 876,
       "imagem": "https://m.media-amazon.com/images/I/91Gse4-mymL._AC_SX569_.jpg",
       "patrocinado": false,
@@ -1077,7 +1077,7 @@
       "avaliacoes_produto": 867,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B0DLXVM1SZ",
@@ -1097,7 +1097,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 280,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1119,7 +1119,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 325,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1165,7 +1165,7 @@
       "avaliacoes_produto": 716,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B098GTQL6N",
@@ -1187,7 +1187,7 @@
       "avaliacoes_produto": 322,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B0DDM2P8VM",
@@ -1206,7 +1206,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.8,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1226,14 +1226,14 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.95,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B08HKWLNPV",
       "titulo": "Placa-mãe ASRock AMD A520 Socket AM4 Micro ATX DDR4-SDRAM | Amazon.com.br",
-      "preco": 396.0,
+      "preco": 395.99,
       "preco_referencia": 549.99,
       "estrelas": 4.5,
       "avaliacoes": 382,
@@ -1246,7 +1246,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1268,7 +1268,7 @@
       "titulo_jaccard": 0.93,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1290,14 +1290,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 759,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D1DN9GR2",
       "titulo": "Teclado Mecânico Gamer Sem Fio Logitech G515 com Design TKL,Tecnologia LIGHTSPEED, RGB LIGHTSYNC, Conexão USB ou Bluetooth, Switch GL Brown Tactile e Bateria Recarregável - Branco",
-      "preco": 656.91,
+      "preco": 656.92,
       "preco_referencia": 949.9,
       "estrelas": 4.8,
       "avaliacoes": 651,
@@ -1312,7 +1312,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 651,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1358,7 +1358,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.1,
       "avaliacoes_produto": 330,
-      "verificado_em": "2026-12-11T19:30:06-03:00"
+      "verificado_em": "2026-12-12T07:30:06-03:00"
     },
     {
       "asin": "B0FTZN4CM3",
@@ -1378,21 +1378,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 230,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0CJD6BD91",
       "titulo": "Teclado Mecanico Sem Fio Redragon Fizz Pro RGB Preto Switch Marrom",
-      "preco": 217.56,
+      "preco": 237.4,
       "preco_referencia": 308.75,
       "estrelas": 4.6,
       "avaliacoes": 277,
       "imagem": "https://m.media-amazon.com/images/I/61M6S63ArvL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 30,
+      "desconto_pct": 23,
       "categoria": "Informática",
       "titulo_produto": "Teclado Mecanico Sem Fio Redragon Fizz Pro RGB Preto Switch Marrom",
       "disponivel": true,
@@ -1400,7 +1400,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 274,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1422,21 +1422,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 492,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B09YMX71JZ",
       "titulo": "Teclado Mecânico Gamer Redragon Fizz 60% Switch Azul Rainbow Preto K617-R-B",
-      "preco": 155.0,
+      "preco": 160.35,
       "preco_referencia": 199.0,
       "estrelas": 4.8,
       "avaliacoes": 596,
       "imagem": "https://m.media-amazon.com/images/I/61ygOAYPNVL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 22,
+      "desconto_pct": 19,
       "categoria": "Informática",
       "titulo_produto": "Teclado Mecânico Gamer Redragon Fizz 60% Switch Azul Rainbow Preto K617-R-B",
       "disponivel": true,
@@ -1444,7 +1444,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 591,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1466,7 +1466,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 213,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1488,7 +1488,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 198,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1532,88 +1532,88 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 490,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B09B8VWZRG",
       "titulo": "Máquina de Lavar Electrolux 17kg Branca Essential Care com Cesto Inox e Jet&Clean (LED17) - 127V",
-      "preco": 1999.0,
+      "preco": 1899.05,
       "preco_referencia": 3249.0,
       "estrelas": 4.7,
       "avaliacoes": 475,
       "imagem": "https://m.media-amazon.com/images/I/41cbbClO-jL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 38,
+      "desconto_pct": 42,
       "categoria": "Lavanderia",
       "titulo_produto": "Máquina de Lavar Electrolux 17kg Branca Essential Care com Cesto Inox e Jet&Clean (LED17) - 127V",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D9YS13X6",
       "titulo": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Inox 11kg 127V | Amazon.com.br",
-      "preco": 2935.89,
+      "preco": 2772.79,
       "preco_referencia": 3893.68,
       "estrelas": 4.8,
       "avaliacoes": 129,
       "imagem": "https://m.media-amazon.com/images/I/51Yb5tekSxL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 25,
+      "desconto_pct": 29,
       "categoria": "Lavanderia",
       "tentativas_falhas": 1,
       "titulo_produto": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Inox 11kg 127V | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D9YTXRB7",
       "titulo": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 220V | Amazon.com.br",
-      "preco": 2999.0,
+      "preco": 3324.9,
       "preco_referencia": 3577.89,
       "estrelas": 4.6,
       "avaliacoes": 127,
       "imagem": "https://m.media-amazon.com/images/I/51Hw5cBatiL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 16,
+      "desconto_pct": 7,
       "categoria": "Lavanderia",
       "titulo_produto": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 220V | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B00HGNXC8Q",
       "titulo": "Máquina de Lavar Panasonic 15kg Branca Função Vanish NA-F150B1W 127v",
-      "preco": 1899.05,
+      "preco": 1956.24,
       "preco_referencia": 2299.0,
       "estrelas": 4.6,
       "avaliacoes": 422,
       "imagem": "https://m.media-amazon.com/images/I/61gXZ2VqfdL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 17,
+      "desconto_pct": 15,
       "categoria": "Lavanderia",
       "titulo_produto": "Máquina de Lavar Panasonic 15kg Branca Função Vanish NA-F150B1W 127v",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1635,7 +1635,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1657,7 +1657,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 339,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1679,7 +1679,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 339,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1701,7 +1701,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 115,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1723,14 +1723,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 705,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B00DCTI47M",
       "titulo": "Máquina de Lavar Panasonic 15kg Titânio 127v NA-F150B1T",
-      "preco": 2228.89,
+      "preco": 2228.91,
       "preco_referencia": 2599.0,
       "estrelas": 4.6,
       "avaliacoes": 422,
@@ -1745,7 +1745,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 396,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1767,7 +1767,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 40,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1789,14 +1789,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 47,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B00HGOQVF6",
       "titulo": "Máquina de lavar Intuitive+ Panasonic 19kg Lavagem Eficiente SmartSense Sistema Ciclone Ciclo Pet NA-F190G1BB 220V",
-      "preco": 2378.0,
+      "preco": 2378.01,
       "preco_referencia": 3249.0,
       "estrelas": 4.3,
       "avaliacoes": 32,
@@ -1811,21 +1811,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.2,
       "avaliacoes_produto": 30,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B09B929QDL",
       "titulo": "Máquina de Lavar 17kg Electrolux Essential Care com Cesto Inox, Jet&Clean e Ultra Filter (LED17) 220v",
-      "preco": 1999.0,
+      "preco": 1899.05,
       "preco_referencia": 2420.0,
       "estrelas": 4.7,
       "avaliacoes": 214,
       "imagem": "https://m.media-amazon.com/images/I/41jXZmfuQoL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 17,
+      "desconto_pct": 22,
       "categoria": "Lavanderia",
       "titulo_produto": "Máquina de Lavar 17kg Electrolux Essential Care com Cesto Inox, Jet&Clean e Ultra Filter (LED17) 220v",
       "disponivel": true,
@@ -1833,7 +1833,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 210,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1855,7 +1855,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.0,
       "avaliacoes_produto": 79,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1877,7 +1877,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 712,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1921,7 +1921,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 190,
-      "verificado_em": "2026-12-11T19:30:06-03:00",
+      "verificado_em": "2026-12-12T07:30:06-03:00",
       "descartar": null,
       "origem": "coleta"
     }
