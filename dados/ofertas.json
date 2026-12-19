@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T07:30:03-03:00",
+  "gerado_em": "2026-12-19T19:30:07-03:00",
   "total": 89,
   "ofertas": [
     {
@@ -81,7 +81,7 @@
       "imagem": "https://m.media-amazon.com/images/I/41W+miLnA1L._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 865.56,
       "desconto_pct": 9,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "categoria": "Casa & Utilidades",
       "titulo": "Frigobar Eos 71 Litros Ice Compact Branco Efb80 110v | Amazon.com.br",
       "origem": "curadoria"
@@ -161,7 +161,7 @@
       "imagem": "https://m.media-amazon.com/images/I/6157NUZTSsL._AC_UF500,500_QL80_.jpg",
       "preco_referencia": 1033.7,
       "desconto_pct": 71,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "categoria": "Informática",
       "titulo": "Gamdias Water Cooler Aura GL240 V2 240mm ARGB Compatível c/ Intel LGA 1700/1200/1151 e AMD AM5/AM4 Desktop | Amazon.com.br",
       "origem": "curadoria"
@@ -182,7 +182,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -202,21 +202,21 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.83,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0DPKZLMPC",
       "titulo": "MONDIAL Aspirador de Pó Turbo Cycle Hepa, Azul Escuro/Inox, 1550W, 110V - AP-41-BLI",
-      "preco": 189.99,
+      "preco": 184.0,
       "preco_referencia": 329.9,
       "estrelas": 4.8,
       "avaliacoes": 363,
       "imagem": "https://m.media-amazon.com/images/I/41Vq3lzz1HL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 42,
+      "desconto_pct": 44,
       "categoria": "Casa & Utilidades",
       "titulo_produto": "MONDIAL Aspirador de Pó Turbo Cycle Hepa, Azul Escuro/Inox, 1550W, 110V - AP-41-BLI",
       "disponivel": true,
@@ -224,21 +224,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0BG6D7QVB",
       "titulo": "Aspirador de Pó Vertical 2 em Portátil 1000W - 110V - Gaabor",
-      "preco": 120.43,
+      "preco": 137.74,
       "preco_referencia": 319.0,
       "estrelas": 4.5,
       "avaliacoes": 315,
       "imagem": "https://m.media-amazon.com/images/I/51KMnOIVLuL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 62,
+      "desconto_pct": 57,
       "categoria": "Casa & Utilidades",
       "titulo_produto": "Aspirador de Pó Vertical 2 em Portátil 1000W - 110V - Gaabor",
       "disponivel": true,
@@ -246,7 +246,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 309,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -268,7 +268,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 803,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -290,7 +290,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 444,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -312,7 +312,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 545,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -378,7 +378,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 102,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -400,7 +400,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 657,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -422,7 +422,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 164,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -466,7 +466,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 716,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -490,7 +490,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 830,
-      "verificado_em": "2026-12-19T07:30:03-03:00"
+      "verificado_em": "2026-12-19T19:30:07-03:00"
     },
     {
       "asin": "B09N5G6DGX",
@@ -508,7 +508,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -535,20 +535,20 @@
     {
       "asin": "B08K1B2NHM",
       "titulo": "Britânia Batedeira Planetaria BBP760P Power Plus Turbo 127 V | Amazon.com.br",
-      "preco": 215.91,
+      "preco": 227.91,
       "preco_referencia": 476.24,
-      "estrelas": 4.5,
+      "estrelas": 4.4,
       "avaliacoes": 479,
       "imagem": "https://m.media-amazon.com/images/I/51LYXnyywSL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 55,
+      "desconto_pct": 52,
       "categoria": "Cozinha",
       "titulo_produto": "Britânia Batedeira Planetaria BBP760P Power Plus Turbo 127 V | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-14T07:30:05-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -568,27 +568,27 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D98FM9KP",
       "titulo": "MONDIAL Liquidificador Pratic Turbo, Preto, 550W, 110V - L-98-B | Amazon.com.br",
-      "preco": 94.9,
+      "preco": 84.94,
       "preco_referencia": 154.9,
       "estrelas": 4.6,
       "avaliacoes": 388,
       "imagem": "https://m.media-amazon.com/images/I/51ddQ2FJr-L._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 39,
+      "desconto_pct": 45,
       "categoria": "Cozinha",
       "titulo_produto": "MONDIAL Liquidificador Pratic Turbo, Preto, 550W, 110V - L-98-B | Amazon.com.br",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -629,7 +629,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.94,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -650,7 +650,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -671,7 +671,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.94,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -691,7 +691,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -713,21 +713,21 @@
       "titulo_jaccard": 0.86,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0BYK6RQHB",
       "titulo": "Liquidificador Philco PLQ2100PI 12 + Turbo 3L 1400W 127V",
-      "preco": 174.9,
+      "preco": 159.0,
       "preco_referencia": 289.0,
       "estrelas": 4.5,
       "avaliacoes": 992,
       "imagem": "https://m.media-amazon.com/images/I/51Ch-TXFeQL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 39,
+      "desconto_pct": 45,
       "categoria": "Cozinha",
       "titulo_produto": "Liquidificador Philco PLQ2100PI 12 + Turbo 3L 1400W 127V",
       "disponivel": true,
@@ -735,7 +735,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 966,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -757,7 +757,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 704,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -779,7 +779,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 492,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -804,7 +804,7 @@
       "descartar": null,
       "origem": "coleta",
       "tentativas_falhas": 1,
-      "verificado_em": "2026-12-19T07:30:03-03:00"
+      "verificado_em": "2026-12-19T19:30:07-03:00"
     },
     {
       "asin": "B09LMFKL6G",
@@ -824,7 +824,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 695,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -865,7 +865,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.9,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -886,7 +886,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -906,7 +906,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.91,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -926,7 +926,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -946,7 +946,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.89,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -966,7 +966,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -988,7 +988,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 776,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1010,7 +1010,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 45,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1032,7 +1032,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.3,
       "avaliacoes_produto": 44,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1056,19 +1056,19 @@
       "avaliacoes_produto": 867,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-19T07:30:03-03:00"
+      "verificado_em": "2026-12-19T19:30:07-03:00"
     },
     {
       "asin": "B0DLXVM1SZ",
       "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessórios",
-      "preco": 208.99,
+      "preco": 202.38,
       "preco_referencia": 543.78,
       "estrelas": 4.7,
       "avaliacoes": 286,
       "imagem": "https://m.media-amazon.com/images/I/71KgwGod0RL._AC_SX569_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 62,
+      "desconto_pct": 63,
       "categoria": "Ferramentas & Automotivo",
       "titulo_produto": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessórios",
       "disponivel": true,
@@ -1076,7 +1076,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 280,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1098,7 +1098,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 325,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1144,7 +1144,7 @@
       "avaliacoes_produto": 716,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-19T07:30:03-03:00"
+      "verificado_em": "2026-12-19T19:30:07-03:00"
     },
     {
       "asin": "B098GTQL6N",
@@ -1166,7 +1166,7 @@
       "avaliacoes_produto": 322,
       "descartar": null,
       "origem": "coleta",
-      "verificado_em": "2026-12-19T07:30:03-03:00"
+      "verificado_em": "2026-12-19T19:30:07-03:00"
     },
     {
       "asin": "B0DDM2P8VM",
@@ -1185,7 +1185,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.8,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1205,7 +1205,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.95,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1225,7 +1225,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.88,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1247,7 +1247,7 @@
       "titulo_jaccard": 0.93,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1269,7 +1269,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 759,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1291,7 +1291,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 651,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1337,7 +1337,7 @@
       "origem": "coleta",
       "estrelas_produto": 4.1,
       "avaliacoes_produto": 330,
-      "verificado_em": "2026-12-19T07:30:03-03:00"
+      "verificado_em": "2026-12-19T19:30:07-03:00"
     },
     {
       "asin": "B0FTZN4CM3",
@@ -1357,14 +1357,14 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 230,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0CJD6BD91",
       "titulo": "Teclado Mecanico Sem Fio Redragon Fizz Pro RGB Preto Switch Marrom",
-      "preco": 199.99,
+      "preco": 199.98,
       "preco_referencia": 308.75,
       "estrelas": 4.6,
       "avaliacoes": 277,
@@ -1379,7 +1379,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 274,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1401,7 +1401,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 492,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1423,7 +1423,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": 591,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1445,7 +1445,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 213,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1467,7 +1467,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 198,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1489,7 +1489,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 735,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1511,7 +1511,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.6,
       "avaliacoes_produto": 490,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1531,7 +1531,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1552,7 +1552,7 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1572,27 +1572,27 @@
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 0.92,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B00HGNXC8Q",
       "titulo": "Máquina de Lavar Panasonic 15kg Branca Função Vanish NA-F150B1W 127v",
-      "preco": 1928.95,
+      "preco": 1943.4,
       "preco_referencia": 2299.0,
       "estrelas": 4.6,
       "avaliacoes": 422,
       "imagem": "https://m.media-amazon.com/images/I/61gXZ2VqfdL._AC_UF500,500_QL80_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 16,
+      "desconto_pct": 15,
       "categoria": "Lavanderia",
       "titulo_produto": "Máquina de Lavar Panasonic 15kg Branca Função Vanish NA-F150B1W 127v",
       "disponivel": true,
       "titulo_confere": true,
       "titulo_jaccard": 1.0,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1614,7 +1614,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.8,
       "avaliacoes_produto": null,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1636,21 +1636,21 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 339,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
     {
       "asin": "B0D15331MK",
       "titulo": "SUGGAR LAVADORA DE ROUPAS LAVAMAX ECO 15KG 110V BRANCA LE1521BR",
-      "preco": 529.0,
+      "preco": 548.1,
       "preco_referencia": 589.0,
       "estrelas": 4.5,
       "avaliacoes": 350,
       "imagem": "https://m.media-amazon.com/images/I/51NVHwCuEqL._AC_SX679_.jpg",
       "patrocinado": false,
       "fonte": "busca",
-      "desconto_pct": 10,
+      "desconto_pct": 7,
       "categoria": "Lavanderia",
       "titulo_produto": "SUGGAR LAVADORA DE ROUPAS LAVAMAX ECO 15KG 110V BRANCA LE1521BR",
       "disponivel": true,
@@ -1658,7 +1658,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 339,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1680,7 +1680,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 115,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1702,7 +1702,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 705,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1724,7 +1724,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 396,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1746,7 +1746,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.4,
       "avaliacoes_produto": 40,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1768,7 +1768,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.5,
       "avaliacoes_produto": 47,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1790,7 +1790,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.2,
       "avaliacoes_produto": 30,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1812,7 +1812,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 210,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1834,7 +1834,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.0,
       "avaliacoes_produto": 79,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
@@ -1856,7 +1856,7 @@
       "titulo_jaccard": 1.0,
       "estrelas_produto": 4.7,
       "avaliacoes_produto": 712,
-      "verificado_em": "2026-12-19T07:30:03-03:00",
+      "verificado_em": "2026-12-19T19:30:07-03:00",
       "descartar": null,
       "origem": "coleta"
     },
