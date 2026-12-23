@@ -104,7 +104,11 @@ def ler(pg, asin):
     # compra continua ativo no anuncio em destaque.
     fora = bool(re.search(r"indispon|fora de estoque", disp, re.I))
     compra = pg.query_selector("#add-to-cart-button") is not None
-    d["disponivel"] = bool(compra) and not fora
+    # "Somente 2 em estoque." e sinal POSITIVO: o botao #add-to-cart-button nem
+    # sempre existe (variacoes, buy box em outro container) e antes isso marcava
+    # o item como indisponivel — a oferta valida era removida da vitrine.
+    em_estoque = bool(re.search(r"em estoque", disp, re.I)) and d["preco"] is not None
+    d["disponivel"] = (compra or em_estoque) and not fora
     if not d["disponivel"]:
         d["motivo"] = f"sem botao de compra (availability={disp[:40]!r})" if not fora else "fora de estoque"
     elif not d["preco"]:
